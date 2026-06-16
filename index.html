@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+    <title>Додаток Погоди 🌤️</title>
+</head>
+<body>
+
+    <div class="weather-container">
+        <h1 class="title">Прогноз погоди 🌍</h1>
+        
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Введіть назву міста (напр. Kyiv)...">
+            <button id="search-btn">Пошук</button>
+        </div>
+
+        <!-- Блок з результатом, який спочатку прихований, поки немає даних -->
+        <div id="weather-info" class="weather-info hidden">
+            <h2 id="city-name">Київ</h2>
+            <div id="weather-temp" class="temp">22°C</div>
+            <div id="weather-desc" class="description">Хмарно з проясненнями</div>
+            
+            <div class="details">
+                <div class="detail-item">
+                    <span>Вологість:</span>
+                    <strong id="weather-humidity">60%</strong>
+                </div>
+                <div class="detail-item">
+                    <span>Вітер:</span>
+                    <strong id="weather-wind">5 м/с</strong>
+                </div>
+            </div>
+        </div>
+        
+        <div id="error-message" class="error-message hidden">Місто не знайдено ❌</div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

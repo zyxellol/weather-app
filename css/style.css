@@ -1,0 +1,85 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%); /* Красивий градієнт нічного неба */
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.weather-container {
+    background: rgba(30, 41, 59, 0.7);
+    backdrop-filter: blur(10px); /* Ефект розмитого скла */
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    width: 380px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.title { font-size: 22px; margin-bottom: 20px; color: #38bdf8; }
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#city-input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid #334155;
+    background: #0f172a;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+}
+
+#city-input:focus { border-color: #38bdf8; }
+
+#search-btn {
+    padding: 12px 20px;
+    background: #38bdf8;
+    color: #0f172a;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#search-btn:hover { background: #7dd3fc; }
+
+/* Блок інформації */
+.weather-info {
+    animation: fadeIn 0.5s ease;
+}
+
+#city-name { font-size: 26px; margin: 0 0 10px 0; }
+.temp { font-size: 54px; font-weight: 700; color: #f59e0b; margin-bottom: 5px; }
+.description { font-size: 16px; color: #94a3b8; margin-bottom: 20px; text-transform: capitalize; }
+
+.details {
+    display: flex;
+    justify-content: space-around;
+    background: rgba(15, 23, 42, 0.5);
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.detail-item { display: flex; flex-direction: column; font-size: 14px; }
+.detail-item span { color: #94a3b8; margin-bottom: 5px; }
+
+/* Допоміжні класи */
+.hidden { display: none !important; }
+.error-message { color: #f87171; font-weight: 600; margin-top: 15px; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
